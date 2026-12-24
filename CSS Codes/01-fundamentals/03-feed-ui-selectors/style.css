@@ -1,0 +1,77 @@
+* {
+  font-family:"courier new";
+}
+
+h3 {
+  color:rgb(185, 54, 185);
+}
+
+h3 {
+  color: #b92b27;
+}
+
+#login {
+  background-color: white;
+}
+
+#signup {
+  background-color: red;
+  color:white;
+}
+
+.upvote {
+  background-color: green;
+  color: blanchedalmond;
+}
+
+.post a {
+  color: purple;
+  background-color: yellow;
+}
+
+nav ul li a {
+  color:hotpink;
+}
+
+p + h3 {
+  text-decoration:underline;
+}
+
+.upvote + Button {
+  background-color: cornflowerblue;
+  color:blue;
+}
+
+div>input {
+  background-color: darksalmon;
+}
+
+input[type="text"] {
+  color: green;
+}
+
+input[type="password"] {
+  color:red;
+}
+
+input[type] {
+  background-color: ghostwhite;
+}
+
+#myId>p {
+  color: green;
+}
+
+button:hover {
+  background-color: black;
+  color: white;
+}
+
+h3:hover {
+  text-decoration:none;
+}
+
+input[type="radio"]:checked+label {
+  color: red;
+  font-weight:bold;
+}

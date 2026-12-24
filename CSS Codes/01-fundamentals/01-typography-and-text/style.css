@@ -1,0 +1,27 @@
+h1 {
+  text-align: center;
+  text-decoration: red double underline;
+  letter-spacing: 50px;
+  font-size: 50px;
+  font-family: arial;
+}
+
+h2 {
+  text-align: end;
+}
+
+p {
+  text-align: justify;
+  text-decoration-style: solid;
+  line-height: 3;
+  font-size: 20px;
+  font-family: Comic;
+}
+
+b {
+  text-decoration: green  wavy  underline;
+}
+
+a {
+  text-decoration:none;
+}

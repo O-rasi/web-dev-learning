@@ -1,0 +1,47 @@
+/* 1. Width transition with ease-in curve and delay */
+#box1 {
+  width: 100px;
+  height: 100px;
+  background: green;
+  transition: 2s ease-in 0.2s;
+}
+
+#box1:hover {
+  width: 600px;
+}
+
+/* 2. Translate and rotate transform */
+#box2 {
+  width: 100px;
+  height: 100px;
+  background: red;
+  transform: translate(200px, 200px) rotate(90deg); /* works */
+  /* transform: rotate(90deg) translate(200px, 200px); */
+}
+
+/* 3. Skew along the X-axis */
+#box3 {
+  width: 100px;
+  height: 100px;
+  background: lightblue;
+  transform: skew(20deg);
+}
+
+/* 4. Box shadow with green blur */
+#box4 {
+  width: 100px;
+  height: 100px;
+  background: lightgreen;
+  box-shadow: 2px 2px 5px green;
+}
+
+/* 5. Background image with 50% opacity */
+#myPic {
+  width: 200px;
+  height: 200px;
+  background: pink;
+  background-image: url(portrait.jpg);
+  background-size: cover;
+  opacity: 50%;
+}
+
