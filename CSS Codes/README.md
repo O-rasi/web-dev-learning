@@ -1,20 +1,37 @@
+[← Back to Repository Home](../README.md)
+
 # CSS Practice & UI Experiments
 
-A personal collection of CSS practice exercises, UI components, and layout experiments built while learning modern CSS from scratch.
+A structured collection of CSS practice exercises, UI components, and layout experiments built while learning modern CSS from scratch.
 
-Open any project's `index.html` in a browser (or with the VS Code **Live Server** extension) to preview it. Every topic and project folder also includes its own `README.md` explaining the HTML structure and CSS rules line by line.
+Open any project's `index.html` in a browser (or with the VS Code **Live Server** extension) to preview it. Every topic and project folder includes its own `README.md` explaining the HTML structure and CSS rules.
+
+## Modules Overview
+
+| Module | Topic | Exercises |
+| --- | --- | :---: |
+| [01-fundamentals/](01-fundamentals/README.md) | Typography, selectors, box model, and cascade | 6 |
+| [02-ui-components/](02-ui-components/README.md) | Small UI components and CSS shapes | 4 |
+| [03-transitions-and-transforms/](03-transitions-and-transforms/README.md) | Hover transitions, transforms, and shadows | 1 |
+| [04-flexbox-and-layouts/](04-flexbox-and-layouts/README.md) | Flexbox alignment, navbars, grids, and cards | 4 |
+| [05-css-grid-and-responsive/](05-css-grid-and-responsive/README.md) | 2D CSS Grid layouts and media queries | 2 |
+| [06-animations/](06-animations/README.md) | Keyframe animations | 1 |
+| [assets/](assets/README.md) | Extra reusable practice images | — |
+| [CSS Mini Project/](CSS%20Mini%20Project/README.md) | Upcoming mini-project *(starter files / in progress)* | — |
 
 ## Folder Structure
 
 ```text
-.
+CSS Codes/
 ├── 01-fundamentals/               # Typography, selectors, box model, and cascade
 ├── 02-ui-components/              # Small UI components and CSS shapes
 ├── 03-transitions-and-transforms/ # Hover transitions, transforms, and shadows
 ├── 04-flexbox-and-layouts/        # Flexbox alignment, navbars, grids, and cards
 ├── 05-css-grid-and-responsive/    # 2D CSS Grid layouts and media queries
 ├── 06-animations/                 # Keyframe animations
-└── assets/                        # Extra practice images
+├── assets/                        # Extra practice images
+├── CSS Mini Project/              # Upcoming mini-project (in progress)
+└── README.md                      # This index
 ```
 
 ## Projects Index
@@ -24,11 +41,11 @@ Open any project's `index.html` in a browser (or with the VS Code **Live Server*
 - [CSS Selectors & Pseudo-Classes](01-fundamentals/02-selectors-and-pseudo-classes/index.html) ([guide](01-fundamentals/02-selectors-and-pseudo-classes/README.md)) — ID, class, child, `:hover`, `:checked`, `:nth-of-type`, and `::first-letter`
 - [Feed UI Selectors Practice](01-fundamentals/03-feed-ui-selectors/index.html) ([guide](01-fundamentals/03-feed-ui-selectors/README.md)) — Q&A feed styling with descendant, sibling, and attribute selectors
 - [Header & Search Bar Styling](01-fundamentals/04-search-header-styling/index.html) ([guide](01-fundamentals/04-search-header-styling/README.md)) — clean header buttons and search input styling
-- [Box Model & Borders](01-fundamentals/05-box-model-and-borders/index.html) ([guide](01-fundamentals/05-box-model-and-borders/README.md)) — borders, border-radius, padding, margins, and sizing
+- [Box Model & Borders](01-fundamentals/05-box-model-and-borders/index.html) ([guide](01-fundamentals/05-box-model-and-borders/README.md)) — borders, `border-radius`, padding, margins, and sizing
 - [Cascade & Inheritance](01-fundamentals/06-cascade-and-inheritance/index.html) ([guide](01-fundamentals/06-cascade-and-inheritance/README.md)) — using the `inherit` keyword across nested form controls
 
 ### 2. UI Components ([02-ui-components/](02-ui-components/README.md))
-- [Traffic Light](02-ui-components/traffic-light/index.html) ([guide](02-ui-components/traffic-light/README.md)) — CSS shapes and border-radius styling
+- [Traffic Light](02-ui-components/traffic-light/index.html) ([guide](02-ui-components/traffic-light/README.md)) — CSS shapes and `border-radius` styling
 - [Smiley Face](02-ui-components/smiley-face/index.html) ([guide](02-ui-components/smiley-face/README.md)) — CSS positioning and layered shapes
 - [Profile Cards](02-ui-components/profile-cards/index.html) ([guide](02-ui-components/profile-cards/README.md)) — image cards with smooth hover shadow transitions
 - [Team Profile Cards](02-ui-components/team-cards/index.html) ([guide](02-ui-components/team-cards/README.md)) — multi-part hover cards with adjacent sibling effects
@@ -48,6 +65,9 @@ Open any project's `index.html` in a browser (or with the VS Code **Live Server*
 
 ### 6. CSS Animations ([06-animations/](06-animations/README.md))
 - [CSS Loading Spinner](06-animations/loading-spinner/index.html) ([guide](06-animations/loading-spinner/README.md)) — continuous 360° spinning ring using `@keyframes` and `border-radius`
+
+### Work in Progress
+- [CSS Mini Project](CSS%20Mini%20Project/README.md) — starter workspace with empty `index.html` and `style.css` placeholders alongside `photo.jpg`
 
 ## Adding New Practice Work
 
