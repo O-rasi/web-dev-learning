@@ -1,4 +1,4 @@
-#navbar {
+/* #navbar {
   height: 50px;
   width: 900px;
   background-color: pink;
@@ -7,6 +7,28 @@
   display: flex;
   justify-content: flex-start;
   align-content: center;
+}
+
+.option {
+  height: 50px;
+  width: 80px;
+  border-radius: 10px;
+  margin-left: 5px;
+  font-size: 24px;
+  line-height: 50px;
+} */
+
+#navbar {
+  height: 50px;
+  width: 900px;
+  background-color: pink;
+  border: 2px solid black;
+  border-radius: 10px;
+  display: flex;
+  justify-content: flex-start;
+  /* align-content: center; */
+  /* align content Distributes/packs entire rows vertically as a group it does not works when there is only one item on the row  plus requires flex-wrap: wrap; to work with multiple wrapped rows.*/
+  /* whereas align-content: center; Aligns each item vertically inside its row plus works with one row and multiple wrappewd rows. */
 }
 
 .option {
